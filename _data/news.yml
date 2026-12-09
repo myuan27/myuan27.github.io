@@ -5,7 +5,7 @@
   date: "2026-11-01T00:00:00Z"
   display_date: "2026.11"
   title: "Battery fast-charging paper accepted by IEEE TTE"
-  content: "Our paper \"[Filter-Augmented Reinforcement Learning for Battery Fast Charging with State of Health and Plating-Aware Reward Design](https://arxiv.org/abs/2610.22787)\" has been accepted for publication in *IEEE Transactions on Transportation Electrification*. Congratulations to all co-authors!"
+  content: "Our paper \"[Filter-Augmented Reinforcement Learning for Battery Fast Charging with State of Health and Plating-Aware Reward Design](https://ieeexplore.ieee.org/document/11816465)\" has been accepted for publication in *IEEE Transactions on Transportation Electrification*. Congratulations to all co-authors!"
 
 - id: "2026-11-ajcai-new-faculty"
   date: "2026-11-01T00:00:00Z"
@@ -35,7 +35,7 @@
   date: "2026-06-01T00:00:00Z"
   display_date: "2026.06"
   title: "Media coverage of health-aware battery fast charging"
-  content: "Our work on lifelong health-aware reinforcement learning for lithium-ion battery fast charging has received broad media coverage, including features by [Chalmers University of Technology](https://www.chalmers.se/en/current/news/e2-ai-extends-ev-battery-lifetime-by-nearly-23-percent-without-increasing-charging-time/) and [IEEE Spectrum](https://spectrum.ieee.org/ev-charging-strategy), highlighting its potential to extend battery lifetime by nearly 23% without increasing charging time."
+  content: "Our work on lifelong health-aware reinforcement learning for lithium-ion battery fast charging has received broad media coverage, including features by [Chalmers University of Technology](https://www.chalmers.se/en/current/news/e2-ai-extends-ev-battery-lifetime-by-nearly-23-percent-without-increasing-charging-time/) [IEEE Spectrum](https://spectrum.ieee.org/ev-charging-strategy), [Xinhua](https://www.news.cn/liangzi/20260514/0b1373e8db3d4dbfa5fec4f6d7451b3b/c.html) and [People's Daily Online](http://kpzg.people.com.cn/n1/2026/0514/c404214-40719473.html), highlighting its potential to extend battery lifetime by nearly 23% without increasing charging time."
 
 - id: "2026-01-contouring-switched"
   date: "2026-01-01T00:00:00Z"

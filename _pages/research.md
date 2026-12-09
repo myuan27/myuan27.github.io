@@ -46,10 +46,51 @@ author_profile: true
       <img class="logo-msca" src="../images/project-logos/marie-curie.png" alt="Marie Skłodowska-Curie Actions" width="940" height="300" loading="lazy">
     </div>
   </header>
+  <p>To achieve carbon neutrality and reduce dependence on fossil energy, solar panels, heat pumps and electric vehicles (EVs) are becoming commonplace in European homes. They cut fossil-based energy use, but they also challenge home energy management: renewable generation is intermittent, and careless charging degrades the batteries in EVs and home storage. The fellowship developed learning-based control at two levels: home energy management decides how much each battery charges and by when, and health-aware fast charging decides how each charge is delivered inside the cell.</p>
+
+  <div class="project-layer-stack" aria-label="Two levels of the fellowship">
+    <a class="project-layer" href="#home-energy-management">
+      <span class="project-layer-tag">Upper level · system</span>
+      <span class="project-layer-name">Home energy management</span>
+      <span class="project-layer-desc">Schedules PV, heat pump, home battery and EV to minimise household cost under comfort, driver and battery-health constraints</span>
+    </a>
+    <p class="project-layer-link">how much to charge, and by when</p>
+    <a class="project-layer project-layer--cell" href="#health-aware-fast-charging">
+      <span class="project-layer-tag">Lower level · battery cell</span>
+      <span class="project-layer-name">Health-aware fast charging</span>
+      <span class="project-layer-desc">Shapes the charging current over the battery's whole life to charge fast without accelerating ageing</span>
+    </a>
+  </div>
+
+  <h4 class="project-experiment-title" id="home-energy-management">Upper level: home energy management</h4>
   <figure class="project-overview">
     <img src="../images/smarthem-system-figure1.png" alt="Smart home energy management system with photovoltaic generation, HVAC, stationary storage and an electric vehicle" width="2000" height="1184" loading="lazy">
   </figure>
-  <p>To achieve carbon neutrality and reduce dependence on fossil energy, solar panels, heat pumps and electric vehicles (EVs) are becoming commonplace in European homes. The abundant solar power, geothermal energy, as well as environmentally friendly electric vehicles, reduce the usage of fossil-based energy, while posing challenges to the home energy management system at the same time due to the intermittent feature of renewable energy and potential battery degradation from EVs. The fellowship investigated smart home energy management to optimise household energy costs while accounting for battery safety and reliability, household and driver demand, and actuator limits.</p>
+  <p>The home energy management system coordinates photovoltaic generation, the heat pump, a stationary battery and the EV. Reinforcement learning handles the uncertainty in solar generation, household demand and EV arrival and departure, while predictive control and explicit constraints protect comfort, the driver's departure needs and battery health. In a Swedish household with solar panels, a home battery and an EV, the learning-based controller had the lowest annual cost among the controllers tested, and the EV was ready for departure on all 364 test days.</p>
+  <p class="project-related-publications">Related publication: <a href="https://ieeexplore.ieee.org/document/11641052">Reinforcement Learning-based Home Energy Management with Heterogeneous Batteries and Stochastic EV Behaviour</a>, IEEE Transactions on Sustainable Energy, 2026.</p>
+
+  <h4 class="project-experiment-title" id="health-aware-fast-charging">Lower level: health-aware battery fast charging</h4>
+  <p>Fast charging is essential for EV adoption, but it accelerates degradation through lithium plating and solid-electrolyte interphase growth. Standard protocols apply the same current and voltage limits whether a cell is new or years old. Our lifelong reinforcement learning policy adapts the charging current as the battery ages, with a terminal-voltage constraint that tightens as the state of health falls. In life-cycle simulation, it extends battery life by 23% with the same average charging time. A follow-up design filters noisy onboard state-of-health estimates and adds a plating-aware reward; it achieves up to 21.4% more equivalent full cycles than constant current–constant voltage charging and stays robust when health measurements are imperfect.</p>
+  <figure class="project-video-figure project-battery-figure">
+    <video class="project-comparison-video project-battery-video" controls muted loop playsinline preload="metadata" data-preview-autoplay poster="../images/battery-fast-charging-poster.jpg" aria-label="Battery health over charging cycles: standard fast charging wears out after 572 cycles, health-aware reinforcement learning after 703 cycles" aria-describedby="battery-caption">
+      <source src="../assets/videos/battery-fast-charging.mp4" type="video/mp4" media="(min-width: 601px)">
+      <source src="../assets/videos/battery-fast-charging-mobile.mp4" type="video/mp4">
+      <a href="../assets/videos/battery-fast-charging.mp4">Download the animation.</a>
+    </video>
+    <figcaption id="battery-caption">Life-cycle simulation at the same charging speed. With standard fast charging, the cell reaches 80% health (end of life) after 572 cycles; with the health-aware reinforcement learning policy, after 703 cycles, 23% more. Reported in <a href="https://ieeexplore.ieee.org/document/11217267">IEEE TTE</a>.</figcaption>
+  </figure>
+  <p class="project-related-publications">Related publications:</p>
+  <ul class="project-publication-list">
+    <li><a href="https://ieeexplore.ieee.org/document/11217267">Lifelong Reinforcement Learning for Health-Aware Fast Charging of Lithium-ion Batteries</a>, IEEE Transactions on Transportation Electrification, vol. 12, no. 1, pp. 1129–1140, 2026.</li>
+    <li><a href="https://ieeexplore.ieee.org/document/11816465">Filter-Augmented Reinforcement Learning for Battery Fast Charging with State of Health and Plating-Aware Reward Design</a>, IEEE Transactions on Transportation Electrification, 2026 (<a href="https://arxiv.org/abs/2610.22787">arXiv</a>).</li>
+  </ul>
+  <p class="project-related-publications">Media coverage:</p>
+  <div class="project-media-links">
+    <a href="https://www.chalmers.se/en/current/news/e2-ai-extends-ev-battery-lifetime-by-nearly-23-percent-without-increasing-charging-time/">Chalmers University of Technology</a>
+    <a href="https://spectrum.ieee.org/ev-charging-strategy">IEEE Spectrum</a>
+    <a href="https://www.news.cn/liangzi/20260514/0b1373e8db3d4dbfa5fec4f6d7451b3b/c.html">Xinhua (新华网)</a>
+    <a href="http://kpzg.people.com.cn/n1/2026/0514/c404214-40719473.html">People's Daily Online (人民网)</a>
+  </div>
 </article>
 
 <article class="research-project-card" id="motion-control" aria-labelledby="motion-title">

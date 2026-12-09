@@ -14,7 +14,7 @@
       authors: "**Meng Yuan**, Yang Li, Changfu Zou"
       venue: "IEEE Transactions on Transportation Electrification"
       year: 2026
-      url: "https://arxiv.org/abs/2610.22787"
+      url: "https://ieeexplore.ieee.org/document/11816465"
       details: "In press"
       pdf_url: "https://arxiv.org/pdf/2610.22787"
     - title: "Reinforcement Learning-based Home Energy Management with Heterogeneous Batteries and Stochastic EV Behaviour"
@@ -44,8 +44,9 @@
     - title: "Lifelong Reinforcement Learning for Health-Aware Fast Charging of Lithium-ion Batteries"
       authors: "**Meng Yuan**, Changfu Zou"
       venue: "IEEE Transactions on Transportation Electrification"
-      year: 2025
+      year: 2026
       url: "https://ieeexplore.ieee.org/document/11217267"
+      details: "vol. 12, no. 1, pp. 1129–1140"
       pdf_url: "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11217267&tag=1"
     - title: "Short-term load forecasting for an industrial building based on diverse load patterns"
       authors: "**Meng Yuan**, Junwei Xie, Chi Liu, Zhezhuang Xu"
