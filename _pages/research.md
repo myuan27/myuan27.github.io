@@ -129,12 +129,12 @@ author_profile: true
   <h4 class="project-experiment-title" id="biaxial-contouring">Biaxial contouring with input delay</h4>
   <p>The related biaxial contouring study accounts for structural flexibility and input delay, with experimental validation on an ANCA Motion AM-LAB 2000 back-to-back motor hardware-in-the-loop platform. The motor implements the X axis; the Y axis and structural flexibility are emulated, and the end-effector contour is reconstructed from the experimental HIL states.</p>
   <figure class="project-video-figure">
-    <video class="project-comparison-video project-contouring-video" controls muted loop playsinline preload="metadata" data-preview-autoplay poster="../images/motion-control-contouring-poster.jpg" aria-label="X-axis motor HIL experiment and reconstructed XY contour" aria-describedby="contouring-caption">
+    <video class="project-comparison-video project-contouring-video" controls muted loop playsinline preload="metadata" data-preview-autoplay poster="../images/motion-control-contouring-poster.jpg" aria-label="X-axis motor HIL experiment, with a zoomed motor view, synchronised with the reconstructed XY contour" aria-describedby="contouring-caption">
       <source src="../assets/videos/motion-control-contouring.mp4" type="video/mp4" media="(min-width: 601px)">
       <source src="../assets/videos/motion-control-contouring-mobile.mp4" type="video/mp4">
-      <a href="../assets/videos/motion-control-contouring.mp4">Download the comparison video.</a>
+      <a href="../assets/videos/motion-control-contouring.mp4">Download the HIL contouring video.</a>
     </video>
-    <figcaption id="contouring-caption">AM-LAB 2000 back-to-back motor HIL experiment and XY contour reconstructed from experimental states. Approximately aligned using the X-axis motion; the animation retains its original 0–8 s experimental timeline. Reported in <a href="https://doi.org/10.1109/TIE.2026.3711431">IEEE TIE, 2026</a>.</figcaption>
+    <figcaption id="contouring-caption">AM-LAB 2000 back-to-back motor HIL experiment (left) and the XY contour reconstructed from the experimental states (right), synchronised over the 0–8 s run. The motor view zooms in from about 0.5 s to 7 s to show the X-axis rotation. The peak contouring error is 1.6 mm, within the 4 mm bound, with a one-sample input delay. Reported in <a href="https://doi.org/10.1109/TIE.2026.3711431">IEEE TIE, 2026</a>.</figcaption>
   </figure>
   <p class="project-related-publications">Related publication: <a href="https://doi.org/10.1109/TIE.2026.3711431">Contouring Error Bounded Control for Biaxial Systems With Structural Flexibility and Input Delay</a>, IEEE Transactions on Industrial Electronics, 2026.</p>
 </article>
